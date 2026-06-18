@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FD calculator</title>
+    <style>
+        .calculator {
+            max-width: 400px;
+            margin: 0 auto;
+            padding: 20px;
+            border: 2px solid red;
+            border-radius: 5px;
+            background-color: pink;
+        }
+        .input-section {
+            margin-bottom: 50px;
+        }
+        .input-section label {
+            display: block;
+            margin-bottom: 10px;
+        }
+        .input-section input[type="range"] {
+            width: 100%;
+        }
+        .output-section p {
+            font-size: 2.0em;
+            margin: 10px 0;
+
+        }
+        body {
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="calculator">
+        <h1>FD Calculator</h1>
+        <div class="input-section">
+        <label for="principal"><h2>Principal Amount:</h2></label>
+        <input type="range" id="principal" min="1000" max="1000000" step="1000" value="1000000">
+        <span id="principalValue"><h2>1000</h2></span>
+        </div>  
+
+        <div class="input-section">
+        <label for="rate"> <h2>Rate of Interest (%):</label>
+        <input type="range" id="rate" min="1" max="18" step="0.1" value="6.5">
+        <span id="rateValue"><h2>6.5%</h2></span><br><br>
+        </div>
+
+        <div class="input-section">
+        <label for="time"><h2>Time (in years):</h2></label>
+        <input type="range" id="time" min="1" max="65" step="1" value="6">
+        <span id="timeValue"><h2>6</h2></span><br><br>
+        </div>  
+        <button onclick="calculator()"><h1>invest now</h1></button><br><br>
+        <div class="output-section">
+            <p> invest amount :<span id="investedAmount">---</span></p>
+            <p> estimated returns:<span id="estimated-Returns">---</span></p>
+            <p> total amount :<span id="total-value">---</span></p>
+        </div>
+        </div>
+        <p id="result"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
